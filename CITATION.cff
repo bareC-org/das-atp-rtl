@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "Decentralized Fiber-Optic Distributed Acoustic Sensing and Bare-Metal RTL Safety Interlocking for Automatic Train Protection: Simulation and Verilog-2005 RTL Suite"
+message: "If you use this simulation suite or Verilog-2005 RTL, please cite this work."
+type: software
+authors:
+  - family-names: "Nandi"
+    given-names: "Rounak"
+    affiliation: "Arambagh, Hooghly, West Bengal, India"
+license: MIT
+version: "1.0.0"
+repository-code: "https://github.com/bareC-org/das-atp-rtl"
+keywords:
+  - distributed acoustic sensing
+  - phi-OTDR
+  - automatic train protection
+  - Verilog RTL
+  - CORDIC
+  - fixed-point DSP
